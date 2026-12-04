@@ -8,6 +8,8 @@ dependencies = [
     "click",
     "fastapi",
     "jinja2",
+    "opentelemetry-api<1.46",
+    "opentelemetry-sdk<1.46",
     "pillow",
     "python-multipart",
     "uvicorn",
